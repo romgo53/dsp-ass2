@@ -2,3 +2,5 @@ target/
 command
 data
 .vscode/
+test.txt
+gramtest-v3.txt

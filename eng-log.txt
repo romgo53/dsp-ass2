@@ -1,0 +1,173 @@
+2026-01-02 16:00:37,972 INFO org.apache.hadoop.mapreduce.Job (main):  map 48% reduce 5%
+2026-01-02 16:00:55,029 INFO org.apache.hadoop.mapreduce.Job (main):  map 49% reduce 5%
+2026-01-02 16:01:53,216 INFO org.apache.hadoop.mapreduce.Job (main):  map 50% reduce 5%
+2026-01-02 16:02:09,274 INFO org.apache.hadoop.mapreduce.Job (main):  map 50% reduce 6%
+2026-01-02 16:02:10,278 INFO org.apache.hadoop.mapreduce.Job (main):  map 51% reduce 6%
+2026-01-02 16:03:10,440 INFO org.apache.hadoop.mapreduce.Job (main):  map 52% reduce 6%
+2026-01-02 16:03:20,469 INFO org.apache.hadoop.mapreduce.Job (main):  map 53% reduce 6%
+2026-01-02 16:04:24,611 INFO org.apache.hadoop.mapreduce.Job (main):  map 54% reduce 6%
+2026-01-02 16:04:37,639 INFO org.apache.hadoop.mapreduce.Job (main):  map 55% reduce 6%
+2026-01-02 16:05:15,724 INFO org.apache.hadoop.mapreduce.Job (main):  map 56% reduce 6%
+2026-01-02 16:05:23,742 INFO org.apache.hadoop.mapreduce.Job (main):  map 57% reduce 6%
+2026-01-02 16:05:59,814 INFO org.apache.hadoop.mapreduce.Job (main):  map 58% reduce 6%
+2026-01-02 16:06:09,838 INFO org.apache.hadoop.mapreduce.Job (main):  map 59% reduce 6%
+2026-01-02 16:06:27,874 INFO org.apache.hadoop.mapreduce.Job (main):  map 59% reduce 7%
+2026-01-02 16:06:45,910 INFO org.apache.hadoop.mapreduce.Job (main):  map 60% reduce 7%
+2026-01-02 16:07:03,950 INFO org.apache.hadoop.mapreduce.Job (main):  map 61% reduce 7%
+2026-01-02 16:07:27,034 INFO org.apache.hadoop.mapreduce.Job (main):  map 62% reduce 7%
+2026-01-02 16:07:57,095 INFO org.apache.hadoop.mapreduce.Job (main):  map 63% reduce 7%
+2026-01-02 16:08:09,119 INFO org.apache.hadoop.mapreduce.Job (main):  map 64% reduce 7%
+2026-01-02 16:08:42,201 INFO org.apache.hadoop.mapreduce.Job (main):  map 65% reduce 7%
+2026-01-02 16:08:58,245 INFO org.apache.hadoop.mapreduce.Job (main):  map 66% reduce 7%
+2026-01-02 16:09:42,368 INFO org.apache.hadoop.mapreduce.Job (main):  map 67% reduce 7%
+2026-01-02 16:10:11,442 INFO org.apache.hadoop.mapreduce.Job (main):  map 68% reduce 7%
+2026-01-02 16:10:28,487 INFO org.apache.hadoop.mapreduce.Job (main):  map 68% reduce 8%
+2026-01-02 16:11:06,585 INFO org.apache.hadoop.mapreduce.Job (main):  map 69% reduce 8%
+2026-01-02 16:11:32,654 INFO org.apache.hadoop.mapreduce.Job (main):  map 70% reduce 8%
+2026-01-02 16:12:03,725 INFO org.apache.hadoop.mapreduce.Job (main):  map 71% reduce 8%
+2026-01-02 16:12:43,814 INFO org.apache.hadoop.mapreduce.Job (main):  map 72% reduce 8%
+2026-01-02 16:13:08,865 INFO org.apache.hadoop.mapreduce.Job (main):  map 73% reduce 8%
+2026-01-02 16:14:01,964 INFO org.apache.hadoop.mapreduce.Job (main):  map 74% reduce 8%
+2026-01-02 16:14:28,021 INFO org.apache.hadoop.mapreduce.Job (main):  map 75% reduce 8%
+2026-01-02 16:15:17,124 INFO org.apache.hadoop.mapreduce.Job (main):  map 76% reduce 8%
+2026-01-02 16:15:42,174 INFO org.apache.hadoop.mapreduce.Job (main):  map 77% reduce 8%
+2026-01-02 16:16:10,228 INFO org.apache.hadoop.mapreduce.Job (main):  map 77% reduce 9%
+2026-01-02 16:16:16,242 INFO org.apache.hadoop.mapreduce.Job (main):  map 78% reduce 9%
+2026-01-02 16:16:38,284 INFO org.apache.hadoop.mapreduce.Job (main):  map 79% reduce 9%
+2026-01-02 16:16:57,324 INFO org.apache.hadoop.mapreduce.Job (main):  map 80% reduce 9%
+2026-01-02 16:17:14,370 INFO org.apache.hadoop.mapreduce.Job (main):  map 81% reduce 9%
+2026-01-02 16:17:40,438 INFO org.apache.hadoop.mapreduce.Job (main):  map 82% reduce 9%
+2026-01-02 16:18:05,524 INFO org.apache.hadoop.mapreduce.Job (main):  map 83% reduce 9%
+2026-01-02 16:18:30,629 INFO org.apache.hadoop.mapreduce.Job (main):  map 84% reduce 9%
+2026-01-02 16:18:57,700 INFO org.apache.hadoop.mapreduce.Job (main):  map 85% reduce 9%
+2026-01-02 16:19:16,754 INFO org.apache.hadoop.mapreduce.Job (main):  map 86% reduce 9%
+2026-01-02 16:19:28,785 INFO org.apache.hadoop.mapreduce.Job (main):  map 86% reduce 10%
+2026-01-02 16:19:47,831 INFO org.apache.hadoop.mapreduce.Job (main):  map 87% reduce 10%
+2026-01-02 16:20:03,879 INFO org.apache.hadoop.mapreduce.Job (main):  map 88% reduce 10%
+2026-01-02 16:20:40,964 INFO org.apache.hadoop.mapreduce.Job (main):  map 89% reduce 10%
+2026-01-02 16:20:49,984 INFO org.apache.hadoop.mapreduce.Job (main):  map 90% reduce 10%
+2026-01-02 16:21:35,074 INFO org.apache.hadoop.mapreduce.Job (main):  map 91% reduce 10%
+2026-01-02 16:22:01,126 INFO org.apache.hadoop.mapreduce.Job (main):  map 92% reduce 10%
+2026-01-02 16:22:20,167 INFO org.apache.hadoop.mapreduce.Job (main):  map 93% reduce 10%
+2026-01-02 16:23:15,281 INFO org.apache.hadoop.mapreduce.Job (main):  map 94% reduce 10%
+2026-01-02 16:23:52,365 INFO org.apache.hadoop.mapreduce.Job (main):  map 95% reduce 10%
+2026-01-02 16:23:53,368 INFO org.apache.hadoop.mapreduce.Job (main):  map 95% reduce 11%
+2026-01-02 16:24:36,464 INFO org.apache.hadoop.mapreduce.Job (main):  map 96% reduce 11%
+2026-01-02 16:24:58,507 INFO org.apache.hadoop.mapreduce.Job (main):  map 97% reduce 11%
+2026-01-02 16:25:55,645 INFO org.apache.hadoop.mapreduce.Job (main):  map 98% reduce 11%
+2026-01-02 16:26:15,700 INFO org.apache.hadoop.mapreduce.Job (main):  map 99% reduce 11%
+2026-01-02 16:26:49,784 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 11%
+2026-01-02 16:26:57,819 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 16%
+2026-01-02 16:26:59,824 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 23%
+2026-01-02 16:27:03,854 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 24%
+2026-01-02 16:27:05,872 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 27%
+2026-01-02 16:27:09,886 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 28%
+2026-01-02 16:27:24,925 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 37%
+2026-01-02 16:27:49,987 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 38%
+2026-01-02 16:28:02,026 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 39%
+2026-01-02 16:28:10,049 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 40%
+2026-01-02 16:28:20,082 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 41%
+2026-01-02 16:28:42,149 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 42%
+2026-01-02 16:28:52,181 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 43%
+2026-01-02 16:29:00,201 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 44%
+2026-01-02 16:29:18,319 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 45%
+2026-01-02 16:29:24,334 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 46%
+2026-01-02 16:29:34,356 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 55%
+2026-01-02 16:29:40,369 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 61%
+2026-01-02 16:29:48,386 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 62%
+2026-01-02 16:29:52,394 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 63%
+2026-01-02 16:29:56,402 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 66%
+2026-01-02 16:30:02,414 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 70%
+2026-01-02 16:30:08,428 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 75%
+2026-01-02 16:30:14,442 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 77%
+2026-01-02 16:30:22,478 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 78%
+2026-01-02 16:30:26,529 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 79%
+2026-01-02 16:30:32,555 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 80%
+2026-01-02 16:30:38,567 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 81%
+2026-01-02 16:30:44,581 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 82%
+2026-01-02 16:30:50,592 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 83%
+2026-01-02 16:31:02,622 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 84%
+2026-01-02 16:31:10,640 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 85%
+2026-01-02 16:31:20,660 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 86%
+2026-01-02 16:31:32,684 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 87%
+2026-01-02 16:31:40,699 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 88%
+2026-01-02 16:31:50,719 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 89%
+2026-01-02 16:32:02,743 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 90%
+2026-01-02 16:32:10,761 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 91%
+2026-01-02 16:32:20,781 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 92%
+2026-01-02 16:32:34,810 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 93%
+2026-01-02 16:32:44,836 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 94%
+2026-01-02 16:32:52,853 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 95%
+2026-01-02 16:33:04,884 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 96%
+2026-01-02 16:33:14,905 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 97%
+2026-01-02 16:33:25,926 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 98%
+2026-01-02 16:33:38,951 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 99%
+2026-01-02 16:33:56,990 INFO org.apache.hadoop.mapreduce.Job (main):  map 100% reduce 100%
+2026-01-02 16:34:07,028 INFO org.apache.hadoop.mapreduce.Job (main): Job job_1767338417471_0004 completed successfully
+2026-01-02 16:34:07,073 INFO org.apache.hadoop.mapreduce.Job (main): Counters: 60
+	File System Counters
+		FILE: Number of bytes read=8177573564
+		FILE: Number of bytes written=16410306039
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=22253
+		HDFS: Number of bytes written=0
+		HDFS: Number of read operations=187
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=0
+		HDFS: Number of bytes read erasure-coded=0
+		S3: Number of bytes read=12502944724
+		S3: Number of bytes written=155250
+		S3: Number of read operations=0
+		S3: Number of large read operations=0
+		S3: Number of write operations=0
+	Job Counters 
+		Killed map tasks=2
+		Launched map tasks=187
+		Launched reduce tasks=3
+		Data-local map tasks=187
+		Total time spent by all maps in occupied slots (ms)=16158939648
+		Total time spent by all reduces in occupied slots (ms)=9173403648
+		Total time spent by all map tasks (ms)=10520143
+		Total time spent by all reduce tasks (ms)=2986134
+		Total vcore-milliseconds taken by all map tasks=10520143
+		Total vcore-milliseconds taken by all reduce tasks=2986134
+		Total megabyte-milliseconds taken by all map tasks=16158939648
+		Total megabyte-milliseconds taken by all reduce tasks=9173403648
+	Map-Reduce Framework
+		Map input records=317362178
+		Map output records=317362178
+		Map output bytes=12501224104
+		Map output materialized bytes=8177600030
+		Input split bytes=22253
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=43
+		Reduce shuffle bytes=8177600030
+		Reduce input records=317362178
+		Reduce output records=4285
+		Spilled Records=634724356
+		Shuffled Maps =561
+		Failed Shuffles=0
+		Merged Map outputs=561
+		GC time elapsed (ms)=283865
+		CPU time spent (ms)=3214080
+		Physical memory (bytes) snapshot=160997675008
+		Virtual memory (bytes) snapshot=591683833856
+		Total committed heap usage (bytes)=143725690880
+		Peak Map Physical memory (bytes)=1053933568
+		Peak Map Virtual memory (bytes)=3109683200
+		Peak Reduce Physical memory (bytes)=2701733888
+		Peak Reduce Virtual memory (bytes)=4468793344
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=12502944724
+	File Output Format Counters 
+		Bytes Written=155250
